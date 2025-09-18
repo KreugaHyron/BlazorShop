@@ -1,0 +1,8 @@
+﻿@using BlazorShop.Components.Layout
+<Found Context="ctx">
+
+    @{
+        RouteData? ctx = null;
+    }
+    <RouteView RouteData="ctx" DefaultLayout="@typeof(MainLayout)" />
+</Found>

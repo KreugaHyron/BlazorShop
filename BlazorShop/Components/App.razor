@@ -1,0 +1,15 @@
+﻿@using BlazorShop.Components.Layout
+
+@code {
+    public RouteData RouteData { get; set; }
+}
+<Router AppAssembly="@typeof(App).Assembly">
+    <Found Context="routeData">
+        <RouteView RouteData="RouteData" DefaultLayout="@typeof(MainLayout)" />
+    </Found>
+    <NotFound>
+        <LayoutView Layout="@typeof(MainLayout)">
+            <p>Сторінку не знайдено.</p>
+        </LayoutView>
+    </NotFound>
+</Router>
